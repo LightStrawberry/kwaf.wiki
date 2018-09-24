@@ -1,6 +1,6 @@
-## 规则语法编写
+## waf rule grammar
 
-### 关键字
+### keyword
 * eq equal
 * neq not equal
 * co contain
